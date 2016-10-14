@@ -1,0 +1,4 @@
+# 14.10.2016 
+- added basic menu 
+- added start symbol selection
+- added basic board, moves are inserting into array
