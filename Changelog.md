@@ -2,3 +2,6 @@
 - added basic menu 
 - added start symbol selection
 - added basic board, moves are inserting into array
+
+# 15.10.2016
+- moves are containing now in seperate class
