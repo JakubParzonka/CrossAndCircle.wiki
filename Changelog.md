@@ -5,3 +5,6 @@
 
 # 15.10.2016
 - moves are containing now in seperate class
+
+# 17.10.2016
+- basic logic implemented
