@@ -7,4 +7,7 @@
 - moves are containing now in seperate class
 
 # 17.10.2016
-- basic logic implemented
+- basic logic implemented(not completely)
+
+#19.10.2016
+- players array are splitted
