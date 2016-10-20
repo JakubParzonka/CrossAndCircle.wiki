@@ -11,3 +11,6 @@
 
 #19.10.2016
 - players array are splitted
+
+#20.10.2016
+- verifying which player won 
